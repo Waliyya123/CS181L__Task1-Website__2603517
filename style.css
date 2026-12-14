@@ -1,0 +1,129 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f2f4f8;
+  color: #222;
+  line-height: 1.6;
+}
+
+header {
+  background-color: rgb(20, 73, 148);
+  color: white;
+  text-align: center;
+  padding: 30px 20px;
+}
+
+#main-title {
+  font-size: 32px;
+  margin-bottom: 5px;
+}
+
+.subtitle {
+  margin-bottom: 15px;
+}
+
+nav {
+  margin-top: 10px;
+}
+
+.nav-link {
+  color: white;
+  text-decoration: none;
+  margin: 0 10px;
+  font-weight: bold;
+  padding: 6px 12px;
+  border-radius: 6px;
+}
+
+.nav-link:hover {
+  background-color: white;
+  color: rgb(20, 73, 148);
+}
+
+main {
+  max-width: 800px;
+  margin: 20px auto;
+  padding: 0 15px;
+}
+
+.card {
+  background-color: white;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 20px;
+}
+
+.card h2 {
+  color: #144994;
+  margin-bottom: 12px;
+  border-bottom: 2px solid #144994;
+  padding-bottom: 5px;
+}
+
+.card img {
+  border-radius: 50%;
+  border: 3px solid #144994;
+  display: block;
+  margin: 10px auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th, td {
+  border: 1px solid #ccc;
+  padding: 10px;
+  text-align: left;
+}
+
+th {
+  background-color: #144994;
+  color: white;
+}
+
+ul {
+  padding-left: 20px;
+}
+
+footer {
+  background-color: black;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: 20px;
+}
+
+/* Dark Mode Theme - JavaScript Feature */
+body.dark-mode {
+  background-color: #121212;
+  color: white;
+}
+
+body.dark-mode header {
+  background-color: #1f1f1f;
+}
+
+body.dark-mode .card {
+  background-color: #1e1e1e;
+  color: white;
+  border-color: #444;
+}
+
+#themeBtn {
+  padding: 8px 14px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  background-color: white;
+  color: #144994;
+  font-weight: bold;
+  margin-left: 10px;
+}
